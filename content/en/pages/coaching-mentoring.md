@@ -6,9 +6,9 @@ seo:
 
 As a woman in tech, I know what it's like to question yourself even when you're doing great work. It's part of why this work matters so much to me.
 
-I help you lead from the heart, trust your voice, and grow into a leadership style that feels like you.
+My coaching helps you turn self-doubt into self-trust, clarify what matters, and take your next step with intention.
 
-Coaching isn't one-size-fits-all. Monthly 1:1 sessions are where many clients see the most progress, and where we build clarity, confidence, and a plan to achieve your goals.
+Coaching isn’t one-size-fits-all. We’ll determine the best cadence together. Many clients see the most progress with monthly 1:1 sessions, while others prefer to meet on a different schedule. These sessions are where we build clarity, confidence, and a plan to achieve your goals.
 
 Together, we often work on:
 

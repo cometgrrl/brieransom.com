@@ -163,6 +163,12 @@ h3 {
 	font-size: var(--step-2);
 }
 
+.home h3 a,
+.home h3 a:hover {
+	color: inherit;
+	text-decoration: underline;
+}
+
 h4 {
 	font-size: var(--step-1);
 }

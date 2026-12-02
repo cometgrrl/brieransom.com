@@ -16,8 +16,8 @@ Here’s how I support teams:
 
 I work with teams and companies who want consistent, reliable delivery without slowing down.
 
-With over 20 years in quality engineering, I’ve led teams, built quality programs, and helped organizations ship reliably at scale. I currently lead quality engineering and automation at Grindr.
+With over 20 years in quality engineering, I’ve led teams, built quality programs, and helped organizations ship reliably at scale.
 
-Previously, I led global quality engineering efforts at Automattic and built a quality and engineering productivity organization from the ground up at Pinger. I’ve also partnered with teams and leaders at companies like Slack, EarnIn, and TestGorilla.
+At Grindr, I overhauled quality engineering and testing to leverage AI from start to finish. Prior to Grindr, I led global quality engineering efforts at Automattic and built a quality and engineering productivity organization from the ground up at Pinger. I’ve also partnered with teams and leaders at companies like Slack, EarnIn, and TestGorilla.
 
 <a class="btn" href="https://zcal.co/brienna" target="_blank" rel="noopener noreferrer">Schedule a Call</a>
