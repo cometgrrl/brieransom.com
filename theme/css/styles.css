@@ -667,6 +667,7 @@ a[aria-current="page"] {
 	width: 100%;
 	height: auto;
 	border-radius: 6px;
+	filter: grayscale(100%);
 }
 
 @media (min-width: 800px) {
