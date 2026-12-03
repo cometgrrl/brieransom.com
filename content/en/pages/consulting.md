@@ -20,7 +20,7 @@ With over 20 years in quality engineering, I’ve led teams, built quality progr
 
 At Grindr, I overhauled quality engineering and testing to leverage AI from start to finish. Prior to Grindr, I led global quality engineering efforts at Automattic and built a quality and engineering productivity organization from the ground up at Pinger. I’ve also partnered with teams and leaders at companies like Slack, EarnIn, and TestGorilla.
 
-<a class="btn" href="https://zcal.co/brienna" target="_blank" rel="noopener noreferrer">Schedule a Call</a>
+<a class="btn" href="https://zcal.co/brienna/virtual-chat" target="_blank" rel="noopener noreferrer">Schedule a Call</a>
 
 <hr>
 

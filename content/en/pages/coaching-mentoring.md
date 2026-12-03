@@ -22,4 +22,4 @@ Women in tech, quality engineers, and leaders who want to do their best work and
 
 I love working with clients on leadership development, values exploration, goal setting, habits and systems, and quality engineering.
 
-<a class="btn" href="https://zcal.co/brienna" target="_blank" rel="noopener noreferrer">Schedule a Call</a>
+<a class="btn" href="https://zcal.co/brienna/intro" target="_blank" rel="noopener noreferrer">Schedule a Free Intro Call</a>
