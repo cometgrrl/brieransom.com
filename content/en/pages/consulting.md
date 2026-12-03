@@ -21,3 +21,12 @@ With over 20 years in quality engineering, I’ve led teams, built quality progr
 At Grindr, I overhauled quality engineering and testing to leverage AI from start to finish. Prior to Grindr, I led global quality engineering efforts at Automattic and built a quality and engineering productivity organization from the ground up at Pinger. I’ve also partnered with teams and leaders at companies like Slack, EarnIn, and TestGorilla.
 
 <a class="btn" href="https://zcal.co/brienna" target="_blank" rel="noopener noreferrer">Schedule a Call</a>
+
+<hr>
+
+## Testimonials
+
+<div class="testimonial">
+  <p><strong>Gabriel Morales</strong> | QE / iOS developer</p>
+  <p><i>Brie taught me what it means to be a thought leader for Quality. She saw our team's potential, always pushed to raise the bar on our work, and led by example by even doing the work herself and showing the results. Her approach changed how I worked out solutions to problems for the better.</i></p>
+</div>
