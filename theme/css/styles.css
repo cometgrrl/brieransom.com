@@ -169,6 +169,12 @@ h3 {
 	text-decoration: underline;
 }
 
+.testimonial + .testimonial {
+	margin-top: var(--space-l);
+	padding-top: var(--space-l);
+	border-top: 1px solid var(--divider);
+}
+
 h4 {
 	font-size: var(--step-1);
 }
